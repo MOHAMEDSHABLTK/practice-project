@@ -9,3 +9,4 @@ Master branch modification
 Feature branch modification
 ## Remote Repository
 This project is now connected to GitHub.
+Updated from GitHub interface
