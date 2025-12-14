@@ -7,3 +7,5 @@ This content is added in feature branch.
 ## Branching Feature
 Master branch modification
 Feature branch modification
+## Remote Repository
+This project is now connected to GitHub.
